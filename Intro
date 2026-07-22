@@ -1,0 +1,109 @@
+# Hi there!
+
+My name is **Pricop Cristian**, and in this repository I'll explain every problem from **LeetCode** (hopefully 🙂).
+
+This isn't meant to be a complete C++ course. Instead, it's an introduction to C++ through solving LeetCode problems. I'll try to avoid solutions that are too complex so you can focus on learning the basics first. As we progress, we'll naturally introduce more advanced concepts when they're needed.
+
+But before we start solving problems, let's go over some fundamental C++ concepts.
+
+If you're already familiar with another programming language, you probably know most of this already, but it's still worth reviewing.
+
+# 1. Variables and what they do
+
+A **variable** is a place where you store data while your program is running. Think of it as a box where you can store numbers, words, or many other types of data.
+
+```cpp
+int myVar = 12;
+```
+
+Here, `int` is the **data type** of the variable. Throughout your programming journey, you'll work with many different data types, but `int` is one of the most common. It stores whole numbers (integers).
+
+### Other common data types
+
+* **bool** – Stores either `true` or `false`.
+* **char** – Stores a single character, such as a letter, number, or symbol.
+* **string** – Stores a sequence of characters (a word or a sentence). Later on, we'll also see how words can be stored using arrays of `char`, known as C-style strings.
+* **unsigned int** – Stores only non-negative integers (0 and positive numbers).
+* **signed int** – Stores both positive and negative integers. (A regular `int` is signed by default.)
+* **float** – Stores real (decimal) numbers with about **6–7 significant digits** of precision.
+* **double** – Similar to `float`, but stores about **15–16 significant digits** of precision. This is the type you'll usually use for decimal numbers.
+* **long long** – Used when an `int` isn't large enough to store the value you need. It's commonly used in competitive programming and LeetCode.
+
+## Naming variables
+
+Variable names should usually describe what they store, especially when working on large projects or with other programmers. A descriptive name makes your code much easier to read.
+
+However, in LeetCode problems, I'll often use short variable names (1–3 letters) because the solutions are usually small, and they're quicker to type.
+
+In the example above, we assigned the value `12` to the variable.
+
+If you don't assign a value when creating a variable, what happens depends on where it's declared. Local variables usually contain an **indeterminate (garbage) value**, while global and static variables are automatically initialized to `0`. We'll learn more about this later.
+
+## End of Part 1
+
+# 2. The basic structure of a C++ program
+
+When you first open an IDE and want to experiment with some C++ code (not on LeetCode), you'll usually start with something like this:
+
+```cpp
+#include <iostream>
+
+using namespace std; // Optional
+
+int main()
+{
+    cout << 1;
+
+    return 0;
+}
+```
+
+Let's break it down line by line.
+
+### `#include <iostream>`
+
+This line tells the compiler:
+
+> "I want to use the `iostream` library in my program."
+
+But what is a library?
+
+A **library** is a collection of pre-written code that you can use in your own programs instead of writing everything from scratch.
+
+The `iostream` library provides useful tools such as:
+
+* `cin` – Reads data that the user types into the terminal and stores it in variables.
+* `cout` – Prints text or values to the console.
+
+### `using namespace std;`
+
+This line allows you to write:
+
+```cpp
+cout << "Hello!";
+```
+
+instead of
+
+```cpp
+std::cout << "Hello!";
+```
+
+It's very common in beginner programs because it makes the code shorter and easier to read. However, many programmers avoid using it in larger projects to prevent naming conflicts.
+
+### `int main()`
+
+This is the **main function**. Every C++ program starts executing from here.
+
+For now, all you need to know is that this is where you'll write the code you want the computer to run.
+
+We'll learn much more about functions later.
+
+`return 0;`
+
+This ends the current function.
+## end 2.
+
+When used inside `main()`, it also tells the operating system that the program finished successfully.
+
+## End of Part 2
