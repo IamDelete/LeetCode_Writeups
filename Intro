@@ -12,7 +12,7 @@ If you're already familiar with another programming language, you probably know 
 
 A **variable** is a place where you store data while your program is running. Think of it as a box where you can store numbers, words, or many other types of data.
 
-```cpp
+```
 int myVar = 12;
 ```
 
@@ -45,7 +45,7 @@ If you don't assign a value when creating a variable, what happens depends on wh
 
 When you first open an IDE and want to experiment with some C++ code (not on LeetCode), you'll usually start with something like this:
 
-```cpp
+```
 #include <iostream>
 
 using namespace std; // Optional
@@ -79,13 +79,13 @@ The `iostream` library provides useful tools such as:
 
 This line allows you to write:
 
-```cpp
+```
 cout << "Hello!";
 ```
 
 instead of
 
-```cpp
+```
 std::cout << "Hello!";
 ```
 
